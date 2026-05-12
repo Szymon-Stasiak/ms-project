@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<JPK xmlns="http://jpk.mf.gov.pl/wzor/2016/03/09/03092/" xmlns:etd="http://crd.gov.pl/xml/schematy/dziedzinowe/mf/2016/01/25/eD/DefinicjeTypy/" xmlns:kck="http://crd.gov.pl/xml/schematy/dziedzinowe/mf/2013/05/23/eD/KodyCECHKRAJOW/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Naglowek>
+    <KodFormularza kodSystemowy="JPK_WB (1)" wersjaSchemy="1-0">JPK_WB</KodFormularza>
+    <WariantFormularza>1</WariantFormularza>
+    <CelZlozenia>1</CelZlozenia>
+    <DataWytworzeniaJPK>2026-05-12T21:33:50</DataWytworzeniaJPK>
+    <DataOd>2024-01-01</DataOd>
+    <DataDo>2024-01-31</DataDo>
+    <DomyslnyKodWaluty>PLN</DomyslnyKodWaluty>
+    <KodUrzedu>1471</KodUrzedu>
+  </Naglowek>
+  <Podmiot1>
+    <IdentyfikatorPodmiotu>
+      <etd:NIP>5261234567</etd:NIP>
+      <etd:PelnaNazwa>Firma Przykladowa Sp. z o.o.</etd:PelnaNazwa>
+      <etd:REGON>146789012</etd:REGON>
+    </IdentyfikatorPodmiotu>
+    <AdresPodmiotu>
+      <etd:KodKraju>PL</etd:KodKraju>
+      <etd:Wojewodztwo>mazowieckie</etd:Wojewodztwo>
+      <etd:Powiat>m.st. Warszawa</etd:Powiat>
+      <etd:Gmina>Srodmiescie</etd:Gmina>
+      <etd:Ulica>Marszalkowska</etd:Ulica>
+      <etd:NrDomu>100</etd:NrDomu>
+      <etd:NrLokalu>5</etd:NrLokalu>
+      <etd:Miejscowosc>Warszawa</etd:Miejscowosc>
+      <etd:KodPocztowy>00-026</etd:KodPocztowy>
+      <etd:Poczta>Warszawa</etd:Poczta>
+    </AdresPodmiotu>
+  </Podmiot1>
+  <NumerRachunku>PL61109010140000071219812874</NumerRachunku>
+  <Salda>
+    <SaldoPoczatkowe>10000.00</SaldoPoczatkowe>
+    <SaldoKoncowe>12350.00</SaldoKoncowe>
+  </Salda>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>1</NumerWiersza>
+    <DataOperacji>2024-01-05</DataOperacji>
+    <NazwaPodmiotu>Klient ABC Sp. z o.o.</NazwaPodmiotu>
+    <OpisOperacji>Zaplata za fakture FV/2024/001</OpisOperacji>
+    <KwotaOperacji>5000.00</KwotaOperacji>
+    <SaldoOperacji>15000.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>2</NumerWiersza>
+    <DataOperacji>2024-01-10</DataOperacji>
+    <NazwaPodmiotu>ZUS</NazwaPodmiotu>
+    <OpisOperacji>Skladki ZUS 01/2024</OpisOperacji>
+    <KwotaOperacji>-1500.00</KwotaOperacji>
+    <SaldoOperacji>13500.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>3</NumerWiersza>
+    <DataOperacji>2024-01-15</DataOperacji>
+    <NazwaPodmiotu>Urzad Skarbowy</NazwaPodmiotu>
+    <OpisOperacji>Zaliczka PIT 01/2024</OpisOperacji>
+    <KwotaOperacji>-850.00</KwotaOperacji>
+    <SaldoOperacji>12650.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>4</NumerWiersza>
+    <DataOperacji>2024-01-20</DataOperacji>
+    <NazwaPodmiotu>Jan Kowalski</NazwaPodmiotu>
+    <OpisOperacji>Wynagrodzenie 01/2024</OpisOperacji>
+    <KwotaOperacji>-4500.00</KwotaOperacji>
+    <SaldoOperacji>8150.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>5</NumerWiersza>
+    <DataOperacji>2024-01-25</DataOperacji>
+    <NazwaPodmiotu>Hurtownia XYZ</NazwaPodmiotu>
+    <OpisOperacji>Zaplata za fakture FV/2024/015</OpisOperacji>
+    <KwotaOperacji>3200.00</KwotaOperacji>
+    <SaldoOperacji>11350.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>6</NumerWiersza>
+    <DataOperacji>2024-01-28</DataOperacji>
+    <NazwaPodmiotu>Dostawca Mat. Sp. z o.o.</NazwaPodmiotu>
+    <OpisOperacji>Zakup materialow FV/2024/022</OpisOperacji>
+    <KwotaOperacji>-2000.00</KwotaOperacji>
+    <SaldoOperacji>9350.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagWiersz typ="G">
+    <NumerWiersza>7</NumerWiersza>
+    <DataOperacji>2024-01-30</DataOperacji>
+    <NazwaPodmiotu>Odbiorca End Sp. z o.o.</NazwaPodmiotu>
+    <OpisOperacji>Zaplata za usluge US/2024/003</OpisOperacji>
+    <KwotaOperacji>3000.00</KwotaOperacji>
+    <SaldoOperacji>12350.00</SaldoOperacji>
+  </WyciagWiersz>
+  <WyciagCtrl>
+    <LiczbaWierszy>7</LiczbaWierszy>
+    <SumaObciazen>8850.00</SumaObciazen>
+    <SumaUznan>11200.00</SumaUznan>
+  </WyciagCtrl>
+</JPK>
